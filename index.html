@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I'm Sorry ❤️</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #ffe6e6; /* Lavender */
+            padding: 50px;
+        }
+        h1 {
+            color: #6a0dad;
+        }
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            font-size: 16px;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            position: absolute;
+        }
+
+        #yesBtn {
+            background-color: #ff69b4; /* Pink */
+            position: static;
+        }
+
+        #noBtn {
+            background-color: #1e90ff; /* Blue */
+        }
+
+        #yesBtn:hover {
+            background-color: #ff4fa3;
+        }
+
+        #noBtn:hover {
+            background-color: #187bcd;
+        }
+
+    </style>
+</head>
+<body>
+
+<h1>I’m Really Sorry 💔</h1>
+
+<p>
+I know I made a mistake, and I truly regret it.<br>
+You mean a lot to me, and I don’t want to lose you.<br><br>
+Can you please forgive me? 🥺
+</p>
+
+<button id="yesBtn" onclick="sayYes()">Yes ❤️</button>
+<button id="noBtn" onmouseover="moveButton()">No 💔</button>
+
+<script>
+function sayYes() {
+    alert("Thank you ❤️");
+}
+
+function moveButton() {
+    var btn = document.getElementById("noBtn");
+
+    var x = Math.random() * (window.innerWidth - 100);
+    var y = Math.random() * (window.innerHeight - 50);
+
+    btn.style.left = x + "px";
+    btn.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
